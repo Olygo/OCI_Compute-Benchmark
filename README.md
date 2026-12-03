@@ -1,4 +1,4 @@
-# OCI Compute Benchmark — December 2026 — Structured Edition
+# OCI Compute Benchmark — December 2026
 
 This edition presents the existing CPU and memory measurements in a consistent analytical sequence: executive summary, scope and methodology, Single-Core analysis, Multi-Core analysis, memory analysis, and workload/migration guidance. Each family remains independent.
 
